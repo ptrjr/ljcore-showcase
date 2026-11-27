@@ -1,62 +1,76 @@
 # LJ Core
-Sistema interno de gestão operacional e controle de ponto — em desenvolvimento e validação.
-O LJ Core surgiu de necessidades identificadas na rotina da LJS Soluções Ambientais. O projeto busca organizar processos operacionais e administrativos, reunindo informações de equipes, escalações e controle de ponto em uma aplicação web.
-Este repositório apresenta o projeto para fins de portfólio. O código-fonte permanece privado. Demonstração disponível mediante solicitação.
-Problema e proposta
-A organização de equipes, obras e registros de jornada envolve informações distribuídas entre planilhas e comunicações operacionais. O LJ Core busca reunir essas informações e facilitar a consulta, a conferência e o acompanhamento dos fluxos.
-O projeto está em evolução. Resultados como redução de tempo ou de erros ainda não são apresentados como métricas comprovadas.
-Áreas contempladas no desenvolvimento
-Gestão operacional
-- Organização de equipes e escalações.
+
+**Desenvolvimento encerrado. Versão preservada para portfólio, demonstração e estudo, sem manutenção ativa.**
+
+**[Acessar o código-fonte e as instruções da demonstração →](https://github.com/ptrjr/ljcore-demo)**
+
+Este repositório reúne a apresentação do projeto. A versão demonstrativa pública está em [`ptrjr/ljcore-demo`](https://github.com/ptrjr/ljcore-demo), com dados fictícios e integrações externas desativadas no modo demo. O repositório original permanece privado.
+
+## Problema e proposta
+
+O LJ Core surgiu de necessidades identificadas na rotina profissional: organizar equipes, obras e registros de jornada distribuídos entre planilhas e comunicações operacionais. O projeto reuniu esses fluxos em uma aplicação web para facilitar a consulta, a conferência e o acompanhamento das operações.
+
+Não são apresentadas métricas comprovadas de redução de tempo ou de erros.
+
+## Funcionalidades implementadas
+
+### Gestão operacional
+
+- Organização de equipes e escalações próprias, terceirizadas ou mistas.
 - Vinculação de veículos, líderes e integrantes.
 - Registro de obras, serviços, contratantes e períodos.
 - Associação de múltiplas obras a uma escalação.
-- Observações por obra e observações gerais.
-- Fluxos de planejamento, aprovação e comunicação.
-- Filtros por período e tratamento de escalações canceladas.
-- Preparação de mensagens para comunicação operacional.
-- Cópia individual de escalações e impressão das informações.
-Controle de ponto
-O Controle de Ponto é um módulo do LJ Core.
+- Planejamento de entregas e montagens, reforço de equipe e registro de conflitos de recursos.
+- Conclusão e retificação de escalações, acompanhamento de obras pendentes e reescalação.
+- Preparação e cópia de mensagens para comunicação operacional.
+- Filtros por período e impressão de informações.
+
+### Controle de ponto
+
 - Importação de planilhas e conferência de registros de jornada.
-- Cadastro e consulta de funcionários.
+- Cadastro de funcionários e acompanhamento de vínculos contratuais.
 - Calendário com feriados e exceções de jornada.
-- Regras de cálculo de carga horária, horas registradas, extras, faltas e saldo.
+- Cálculo de carga horária, horas registradas, extras, faltas e saldo.
 - Identificação de registros incompletos e inconsistências.
 - Comparação de registros de ponto com informações de rastreamento.
-- Relatórios e exportações para apoiar a conferência administrativa.
-As funcionalidades são desenvolvidas de forma incremental e passam por ajustes e validação de fluxos.
-Minha participação
-Atuo no desenvolvimento do projeto a partir da experiência que tenho com os processos da empresa. Minha participação inclui:
+- Ajustes manuais, banco de horas e fechamento por competência.
+- Relatórios operacionais, mensais e de faltas, com exportação em Excel.
+
+## Minha participação
+
+Desenvolvi o projeto a partir da experiência com os processos operacionais e administrativos. Minha participação incluiu:
+
 - Identificação das necessidades e detalhamento de requisitos.
 - Definição de regras de negócio e comportamento esperado dos fluxos.
 - Construção e refinamento de prompts para desenvolvimento assistido por IA.
 - Acompanhamento da implementação e análise das alterações.
 - Testes manuais, identificação de bugs e validação das correções.
 - Evolução iterativa das interfaces e funcionalidades.
-Tecnologias utilizadas
-Área	Tecnologias
-Backend	Node.js, TypeScript e Express
-Persistência	SQLite
-Interface web	HTML, CSS e JavaScript
-Planilhas	ExcelJS e read-excel-file
-Versionamento	Git e GitHub
-Processo	Desenvolvimento assistido por IA e validação manual de fluxos
 
+O desenvolvimento contou com assistência de IA na elaboração e revisão de código e documentação.
 
-Exemplos de evolução do projeto
-- Ajustes para registrar e apresentar múltiplas obras em uma escalação.
-- Inclusão de observações por obra nas informações de comunicação.
-- Revisão de filtros por período nas telas operacionais.
-- Correções relacionadas à exibição e ao tratamento de escalações canceladas.
-- Inclusão de cópia individual e ajustes na impressão das escalações.
-Esses exemplos mostram a evolução do sistema a partir de problemas identificados durante o uso e os testes.
-Status e demonstração
-Status: em desenvolvimento e validação.
-O código-fonte permanece em repositório privado. Uma demonstração do projeto pode ser solicitada pelo LinkedIn.
-Este repositório público contém somente a apresentação do projeto. Não disponibiliza uma instalação do sistema nem credenciais de acesso.
-Autor e contato
-Mauricio Petri Junior
-Estudante de Engenharia de Software na UNIASSELVI e de Desenvolvimento Back-end no SENAI/SCTEC.
-- LinkedIn
-- GitHub
+## Tecnologias utilizadas
+
+| Área | Tecnologias |
+| --- | --- |
+| Backend | Node.js, TypeScript e Express |
+| Persistência | SQLite com `node:sqlite` |
+| Interface web | HTML, CSS e JavaScript |
+| Planilhas | ExcelJS e read-excel-file |
+| Testes | Runner nativo do Node.js e Playwright |
+| Versionamento | Git e GitHub |
+
+## Demonstração pública
+
+O [repositório da demo](https://github.com/ptrjr/ljcore-demo) contém o código-fonte sanitizado, os pré-requisitos, as instruções de instalação e os comandos de teste.
+
+A demonstração roda localmente, cria seu próprio banco SQLite com dados fictícios e dispensa credenciais ou contas externas. No modo demo, as integrações com Secullum e Khronos, os agendadores e os envios externos ficam desativados.
+
+Não há uma aplicação de produção hospedada. O projeto está preservado para demonstração e estudo, sem continuidade de desenvolvimento ou manutenção ativa.
+
+## Autor e contato
+
+**Mauricio Petri Junior**
+
+- [LinkedIn](https://www.linkedin.com/in/mauricio-petri-junior-a1333a249/)
+- [GitHub](https://github.com/ptrjr)
